@@ -27,8 +27,3 @@ Sinta-se à vontade para explorar meus projetos e entrar em contato comigo.👋
   <a href="https://www.linkedin.com/in/Gustavo-Developer" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   
 </div>
-
-<p > 
-  Visitantes<br>
-  <img src="https://profile-counter.deno.dev/gustavodesousalima/count.svg" alt="Gustavo de Sousa Lima Visitor's Count" />
-</p>
